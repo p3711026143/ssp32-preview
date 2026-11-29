@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="com.course.ssp32controllingriskdisplacement" version="1.0"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd
+                      http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd
+                      http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+  </metadata>
+  <organizations default="ORG-1">
+    <organization identifier="ORG-1">
+      <title>Controlling risk: the displacement effect</title>
+      <item identifier="ITEM-1" identifierref="RES-1" isvisible="true">
+        <title>Controlling risk: the displacement effect</title>
+        <adlcp:masteryscore>70</adlcp:masteryscore>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES-1" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="index.html"/>
+      <file href="audio/ssp32-au-call1.mp3"/>
+      <file href="audio/ssp32-au-call2.mp3"/>
+      <file href="audio/ssp32-au-call3.mp3"/>
+      <file href="brand/afc-logo-master-800.png"/>
+      <file href="brand/afc-ssp-start-picture.jpg"/>
+      <file href="brand/fonts/Ubuntu-Light.ttf"/>
+      <file href="brand/fonts/Ubuntu-Medium.ttf"/>
+      <file href="brand/fonts/Ubuntu-Regular.ttf"/>
+      <file href="captions/ssp32-v1-request.ar.vtt"/>
+      <file href="captions/ssp32-v1-request.en.vtt"/>
+      <file href="captions/ssp32-v2-brief.ar.vtt"/>
+      <file href="captions/ssp32-v2-brief.en.vtt"/>
+      <file href="captions/ssp32-v3-inform.ar.vtt"/>
+      <file href="captions/ssp32-v3-inform.en.vtt"/>
+      <file href="fonts/CREDITS.txt"/>
+      <file href="fonts/TwemojiCountryFlags.woff2"/>
+      <file href="icons/client-sign-exit.png"/>
+      <file href="icons/custom-barrier.png"/>
+      <file href="icons/custom-queue.png"/>
+      <file href="icons/custom-stairs.png"/>
+      <file href="icons/custom-walkie-talkie.svg"/>
+      <file href="icons/fluent-3d-automobile.png"/>
+      <file href="icons/fluent-3d-broom.png"/>
+      <file href="icons/fluent-3d-busts-in-silhouette.png"/>
+      <file href="icons/fluent-3d-chart-decreasing.png"/>
+      <file href="icons/fluent-3d-check-mark-button.png"/>
+      <file href="icons/fluent-3d-construction.png"/>
+      <file href="icons/fluent-3d-door.png"/>
+      <file href="icons/fluent-3d-eye.png"/>
+      <file href="icons/fluent-3d-fire.png"/>
+      <file href="icons/fluent-3d-medical-symbol.png"/>
+      <file href="icons/fluent-3d-megaphone.png"/>
+      <file href="icons/fluent-3d-page-facing-up.png"/>
+      <file href="icons/fluent-3d-person-walking.png"/>
+      <file href="icons/fluent-3d-prohibited.png"/>
+      <file href="icons/fluent-3d-repeat-button.png"/>
+      <file href="icons/fluent-3d-shield.png"/>
+      <file href="icons/fluent-3d-speech-balloon.png"/>
+      <file href="icons/fluent-3d-trophy.png"/>
+      <file href="icons/fluent-3d-vertical-traffic-light.png"/>
+      <file href="icons/fluent-3d-warning.png"/>
+      <file href="icons/fluent-3d-wheelchair-symbol.png"/>
+      <file href="icons/fluent-3d-wind-face.png"/>
+      <file href="icons/fluent-color-question-circle.svg"/>
+      <file href="images/cast/C-01.jpg"/>
+      <file href="images/cast/C-05.jpg"/>
+      <file href="images/cast/C-07.jpg"/>
+      <file href="images/cast/C-08.jpg"/>
+      <file href="images/ssp32-crossing-after-blocked.jpg"/>
+      <file href="images/ssp32-crossing-after-good.jpg"/>
+      <file href="images/ssp32-crossing-after-shortcut.jpg"/>
+      <file href="images/ssp32-crossing-before.jpg"/>
+      <file href="images/ssp32-dp1-best.jpg"/>
+      <file href="images/ssp32-dp2-best.jpg"/>
+      <file href="images/ssp32-dp3-best.jpg"/>
+      <file href="images/ssp32-hook-after.jpg"/>
+      <file href="images/ssp32-hook-before.jpg"/>
+      <file href="images/ssp32-hook-faisal.jpg"/>
+      <file href="images/ssp32-kiosk-after-closed.jpg"/>
+      <file href="images/ssp32-kiosk-after-good.jpg"/>
+      <file href="images/ssp32-kiosk-after-plaza.jpg"/>
+      <file href="images/ssp32-kiosk-before.jpg"/>
+      <file href="images/ssp32-ramp-now.jpg"/>
+      <file href="images/ssp32-ramp-whistle.jpg"/>
+      <file href="images/ssp32-rania-laned.jpg"/>
+      <file href="images/ssp32-rania-log.jpg"/>
+      <file href="images/ssp32-slope-after-closed.jpg"/>
+      <file href="images/ssp32-slope-after-good.jpg"/>
+      <file href="images/ssp32-slope-before.jpg"/>
+      <file href="images/ssp32-stairs-after.jpg"/>
+      <file href="images/ssp32-v1-scene.jpg"/>
+      <file href="images/ssp32-v2-scene.jpg"/>
+      <file href="images/ssp32-v3-scene.jpg"/>
+      <file href="images/ssp32-zone-map.jpg"/>
+      <file href="scorm.js"/>
+      <file href="video/ssp32-v1-request.mp4"/>
+      <file href="video/ssp32-v2-brief.mp4"/>
+      <file href="video/ssp32-v3-inform.mp4"/>
+      <file href="aids/SSP3.2-Controlling-risk-and-the-displacement-effect-job-aids.pdf"/>
+      <file href="aids/SSP3.2-Controlling-risk-and-the-displacement-effect-job-aids-pages/p1.jpg"/>
+    </resource>
+  </resources>
+</manifest>
